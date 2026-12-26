@@ -1,0 +1,4 @@
+interface:
+  display_name: "kagou-motion"
+  short_description: "用 HyperFrames 给定剪视频加可编辑特效和动态图解，保留原声和切点"
+  default_prompt: "用 $kagou-motion 给这版定剪视频加解释性动效，不改切点和原声。"

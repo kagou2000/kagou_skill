@@ -1,6 +1,6 @@
 # kagou_skill
 
-一组面向剪映专业版（Jianying Pro）和 CapCut 工作流的本地 Agent 技能。目前包含剪映草稿生成与 SRT 字幕导出两个技能。
+一组面向剪映专业版（Jianying Pro）和 CapCut 工作流的本地 Agent 技能。涵盖剪映草稿生成、SRT 字幕导出、口播粗剪和定剪后期。
 
 ## 包含的技能
 
@@ -19,6 +19,14 @@
 ### `jianying-srt-export`
 
 通过剪映自动字幕或备用语音识别流程，将视频、音频转换为剪映或 CapCut 可导入的 UTF-8 SRT 字幕。
+
+### [`kagou-capcut-roughcut`](.agents/skills/kagou-capcut-roughcut/SKILL.md)
+
+用本地 CapCut Mate 把口播或访谈素材剪成可回剪的剪映草稿，适合挑重录、删赘余和修气口。需要在剪辑工作区准备 CapCut Mate 及剪映。已有对应原片的 SRT 可直接复用。详见 [CapCut Mate 集成说明](.agents/skills/kagou-capcut-roughcut/references/capcut-mate.md)。
+
+### [`kagou-motion`](.agents/skills/kagou-motion/SKILL.md)
+
+用 HyperFrames 给定剪视频制作动态图解、文字动画和字幕样式。仓库包含动效模板和示例。初始化工程需要 Bash、Node.js、jq 和 FFmpeg，渲染依赖见[工程说明](.agents/skills/kagou-motion/references/composition.md)。
 
 ## Draft 功能的开源依赖
 
@@ -43,7 +51,11 @@
 │   ├── requirements.txt
 │   ├── references/
 │   └── scripts/
-└── jianying-srt-export/
+├── jianying-srt-export/
+│   └── SKILL.md
+├── kagou-capcut-roughcut/
+│   └── SKILL.md
+└── kagou-motion/
     └── SKILL.md
 ```
 
@@ -108,4 +120,4 @@ EDL 字段格式和完整工作流请参阅各技能目录中的 `SKILL.md`。
 
 ## License
 
-当前仓库尚未指定开源许可证。在添加许可证前，请勿假定代码可用于再分发或商业用途。
+仓库未指定统一许可证。`kagou-capcut-roughcut` 和 `kagou-motion` 各自附带 LICENSE 和 NOTICE，抖音美好体随附 [SIL Open Font License 1.1](.agents/skills/kagou-motion/assets/hyperframes/assets/fonts/OFL.txt)。

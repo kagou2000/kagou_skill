@@ -1,0 +1,4 @@
+interface:
+  display_name: "kagou-capcut-粗剪"
+  short_description: "用 CapCut Mate 剪口播重录、修气口，交付可回剪的剪映草稿"
+  default_prompt: "用 $kagou-capcut-roughcut 粗剪这段口播，保留自然气口，交付可编辑的剪映草稿。"
