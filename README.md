@@ -1,8 +1,14 @@
 # kagou_skill
 
-一组面向剪映专业版（Jianying Pro）和 CapCut 工作流的本地 Agent 技能。涵盖剪映草稿生成、SRT 字幕导出、口播粗剪和定剪后期。
+一组用于视频文案创作、剪映专业版（Jianying Pro）和 CapCut 后期制作的本地 Agent 技能。
 
 ## 包含的技能
+
+### [`kagou-writing`](.agents/skills/kagou-writing/SKILL.md)
+
+为「Kagou的日常」选题、写口播、改旧稿。可以在本地 Youtuber 素材库中调用，也可以指定库路径。此技能不附带私人文稿。
+
+> 用 $kagou-writing 找找选导师的旧稿，改成一段给准研究生的口播。
 
 ### `jianying-draft-project`
 
@@ -46,6 +52,8 @@
 
 ```text
 .agents/skills/
+├── kagou-writing/
+│   └── SKILL.md
 ├── jianying-draft-project/
 │   ├── SKILL.md
 │   ├── requirements.txt

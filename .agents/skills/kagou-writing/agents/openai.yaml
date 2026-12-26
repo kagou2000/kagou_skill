@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kagou 的口播创作"
+  short_description: "检索 Kagou 旧稿和金句，按个人口播风格选题、改写与起草"
+  default_prompt: "用 $kagou-writing 找找选导师的旧稿，改成一段给准研究生的口播。"
